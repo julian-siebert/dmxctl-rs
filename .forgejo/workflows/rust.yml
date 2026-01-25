@@ -48,8 +48,9 @@ jobs:
         uses: siebert/setup-rust@stable
 
       - name: Set version from tag
+        env:
+          TAG_REF: ${{forgejo.ref}}
         run: |
-          TAG_REF="${forgejo.ref}"
           TAG_VERSION=$(echo "$TAG_REF" | sed 's|refs/tags/v||')
           echo "Setting version to $TAG_VERSION in Cargo.toml"
 
