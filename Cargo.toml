@@ -1,0 +1,32 @@
+[package]
+name = "dmxctl"
+version = "0.0.0"
+description = "System-wide DMX512 control utility with persistent universe state"
+license = "GPL-3.0"
+repository = "https://codeberg.org/siebert/dmxctl-rs"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.48.0", features = ["macros", "rt-multi-thread"], optional = true }
+clap = { version = "4.5.53", features = ["derive", "unicode", "wrap_help", "env"] }
+dmx = "0.2.1"
+
+[[bin]]
+name = "dmxctl"
+path = "src/main.rs"
+required-features = ["cli"]
+
+[lib]
+name = "dmxctl"
+path = "src/lib.rs"
+
+[features]
+default = []
+cli = ["dep:tokio"]
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
