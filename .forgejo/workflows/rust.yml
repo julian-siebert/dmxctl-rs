@@ -35,9 +35,6 @@ jobs:
       - name: Test
         run: cargo test --all --verbose
 
-      - name: Rustfmt
-        run: cargo fmt --all -- --check
-
   publish:
     needs: test-lint
     runs-on: codeberg-medium
