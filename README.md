@@ -32,7 +32,7 @@ This allows multiple CLI invocations to cooperate safely.
 
 ## Filesystem Layout
 
-By default, `dmxctl` stores universes under:
+By default, `dmxctl` stores universes under: `/var/lib/dmx`
 
 ## License
 
