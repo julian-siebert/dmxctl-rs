@@ -52,6 +52,9 @@ use std::{
 
 use dmx::DmxTransmitter;
 
+#[cfg(feature = "cbms")]
+pub mod cbms;
+
 /// Default base path used to store persistent DMX universe state.
 ///
 /// Each DMX adapter gets its own directory under this path, named after

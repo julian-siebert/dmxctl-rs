@@ -14,15 +14,16 @@ dmx = "0.2.1"
 [[bin]]
 name = "dmxctl"
 path = "src/main.rs"
-required-features = ["cli"]
+required-features = ["cli", "cbms"]
 
 [lib]
 name = "dmxctl"
 path = "src/lib.rs"
 
 [features]
-default = []
+default = ["cbms"]
 cli = ["dep:tokio"]
+cbms = []
 
 [profile.release]
 codegen-units = 1
