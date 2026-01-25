@@ -66,6 +66,7 @@ pub const DEFAULT_BASE_PATH: &str = "/var/lib/dmx";
 ///
 /// The universe is always treated as a complete snapshot; partial updates
 /// are not supported at the protocol level.
+#[derive(Clone, Copy, PartialEq, Eq)]
 pub struct Universe(pub [u8; 512]);
 
 impl Display for Universe {
