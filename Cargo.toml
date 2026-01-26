@@ -1,6 +1,6 @@
 [package]
 name = "dmxctl"
-version = "0.0.0"
+version = "0.0.1"
 description = "System-wide DMX512 control utility with persistent universe state"
 license = "GPL-3.0"
 repository = "https://codeberg.org/siebert/dmxctl-rs"
